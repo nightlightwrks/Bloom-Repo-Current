@@ -1,107 +1,29 @@
-2026-12-01 18:40:05 UTC
+2026-12-01 18:46:16 UTC
 Windows-11-10.0.26200-SP0
-Ren'Py 8.5.3.26051504
+Ren'Py 8.5.2.26010301
 
-Early init took 151 ms
-Loading error handling took 110 ms
-Loading script took 2168 ms
-Loading save slot metadata took 1066 ms
-Loading persistent took 1 ms
-Running init code took 229 ms
-Loading analysis data took 22 ms
-Analyze and compile ATL took 8 ms
-Reloading save slot metadata took 30 ms
-Dump and make backups took 34 ms
+Early init took 28 ms
+Loading error handling took 16 ms
+Loading script took 145 ms
+Loading save slot metadata took 49 ms
+Loading persistent took 2 ms
+Failed to initialize steam: Exception('steamapi.InitFlat returned 2 (Cannot create IPC pipe to Steam client process.  Steam is probably not running.)')
+Running init code took 107 ms
+Loading analysis data took 4 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 8 ms
+Dump and make backups took 26 ms
 Cleaning cache took 0 ms
 Making clean stores took 0 ms
-Initial gc took 37 ms
-DPI scale factor: 1.250000
+Initial gc took 33 ms
+DPI scale factor: 1.500000
 nvdrs: Loaded, about to disable thread optimizations.
-nvdrs: b"Couldn't load nvlib." (can be ignored)
-Creating interface object took 2 ms
+nvdrs: Disabled thread optimizations.
+Creating interface object took 126 ms
 Init translation took 0 ms
-Cleaning stores took 0 ms
-Load screen analysis took 26 ms
-Analyze screens took 1 ms
+Cleaning stores took 2 ms
+Load screen analysis took 10 ms
+Analyze screens took 0 ms
 Save screen analysis took 0 ms
 Save pyanalysis took 0 ms
 Save bytecode took 0 ms
-Running _start took 1 ms
-Interface start took 1179 ms
-
-Initializing gl2 renderer:
-primary display bounds: (0, 0, 1920, 1200)
-swap interval: 1 frames
-Windowed mode.
-Vendor: 'Intel'
-Renderer: 'Intel(R) Iris(R) Xe Graphics'
-Version: '4.6.0 - Build 32.0.101.7085'
-Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1200, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
-Screen sizes: virtual=(1920, 1080) physical=(1100, 619) drawable=(1100, 619)
-Maximum texture size: 4096x4096
-
-Full traceback:
-  File "renpy/common/_layout/screen_main_menu.rpym", line 28, in script
-    python hide:
-  File "renpy/ast.py", line 1193, in execute
-    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/python.py", line 1276, in py_exec_bytecode
-    exec(bytecode, globals, locals)
-    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/common/_layout/screen_main_menu.rpym", line 28, in <module>
-    python hide:
-  File "renpy/common/_layout/screen_main_menu.rpym", line 35, in _execute_python_hide
-    ui.interact()
-    ~~~~~~~~~~~^^
-  File "renpy/ui.py", line 306, in interact
-    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
-         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/display/core.py", line 2163, in interact
-    repeat, rv = self.interact_core(
-                 ~~~~~~~~~~~~~~~~~~^
-        preloads=preloads,
-        ^^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-        **kwargs,
-        ^^^^^^^^^
-    )
-    ^
-  File "renpy/display/core.py", line 2709, in interact_core
-    root_widget.visit_all(lambda d: d.per_interact())
-    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 460, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 460, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 460, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-[Previous line repeated 1 more time]
-  File "renpy/display/screen.py", line 508, in visit_all
-    self.child.visit_all(callback, seen=None)
-    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 460, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 460, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "renpy/display/displayable.py", line 460, in visit_all
-    d.visit_all(callback, seen)
-    ~~~~~~~~~~~^^^^^^^^^^^^^^^^
-[Previous line repeated 5 more times]
-  File "renpy/display/displayable.py", line 451, in visit_all
-    for d in self.visit():
-             ~~~~~~~~~~^^ 
-  File "renpy/display/image.py", line 799, in visit
-    self.find_target()
-    ~~~~~~~~~~~~~~~~^^
-  File "renpy/display/image.py", line 699, in find_target
-    raise Exception(error)
-Exception: DynamicImage 'gui/button/check_[prefix_]foreground.webp': could not find image. ('gui/button/check_insensitive_foreground.webp', 'gui/button/check_foreground.webp', and 1 more.)
-
-While loading <renpy.display.im.Image object ('gui/main_menu.webp') at 0x0000000009f9a990>:
-Exception: DynamicImage 'gui/button/check_[prefix_]foreground.webp': could not find image. ('gui/button/check_insensitive_foreground.webp', 'gui/button/check_foreground.webp', and 1 more.)
